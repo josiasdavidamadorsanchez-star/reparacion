@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reparación e Instalación de Aire Acondicionado</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+      overflow-x: hidden;
+    }
+    header {
+      background: linear-gradient(270deg, #007acc, #00c6ff);
+      background-size: 400% 400%;
+      animation: gradientBG 8s ease infinite;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      animation: fadeIn 2s ease;
+    }
+    nav {
+      background-color: #005f99;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+    nav a:hover {
+      color: #ffdd00;
+      transform: scale(1.1);
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    h2 {
+      color: #007acc;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .service {
+      margin-bottom: 50px;
+    }
+    .service img {
+      width: 100%;
+      max-width: 600px;
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transition: transform 0.4s ease;
+    }
+    .service img:hover {
+      transform: scale(1.05);
+    }
+    .contact {
+      background: #007acc;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .contact a {
+      display: inline-block;
+      background: #25D366;
+      padding: 12px 25px;
+      border-radius: 50px;
+      color: white;
+      font-size: 1.2em;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .contact a:hover {
+      background: #1ebe5b;
+    }
+    footer {
+      background-color: #005f99;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    /* Botón flotante WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25D366;
+      color: #fff;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+    /* Animaciones */
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Reparación, Mantenimiento e Instalación de Aires Acondicionados</h1>
+</header>
+
+<nav>
+  <a href="#reparacion">Reparación</a>
+  <a href="#mantenimiento">Mantenimiento</a>
+  <a href="#instalacion">Instalación</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="reparacion" class="service">
+  <h2>Reparación de Aires Acondicionados</h2>
+  <p>Ofrecemos servicio profesional de reparación de aires acondicionados de todas las marcas y modelos. Nuestro equipo detecta y soluciona problemas de manera rápida y eficiente.</p>
+  <img src="Reparacion.jpg" alt="Reparación de Aire Acondicionado">
+</section>
+
+<section id="mantenimiento" class="service">
+  <h2>Mantenimiento Preventivo y Correctivo</h2>
+  <p>Realizamos mantenimiento preventivo para evitar fallos y mantenimiento correctivo para solucionar problemas existentes. Garantizamos un funcionamiento óptimo de tu equipo.</p>
+  <img src="Matenimiento.jpg" alt="Mantenimiento de Aire Acondicionado">
+</section>
+
+<section id="instalacion" class="service">
+  <h2>Instalación de Aires Acondicionados</h2>
+  <p>Instalamos aires acondicionados residenciales y comerciales, asegurando la correcta ubicación y conexión para un rendimiento eficiente y duradero.</p>
+  <img src="Instalacion.jpg" alt="Instalación de Aire Acondicionado">
+</section>
+
+<section id="contacto" class="contact">
+  <h2>Contacto</h2>
+  <p>Llámanos o envíanos un mensaje por WhatsApp:</p>
+  <p><a href="https://wa.me/50492159931" target="_blank">+504 9215-9931</a></p>
+</section>
+
+<footer>
+  &copy; 2025 Reparación e Instalación de Aires Acondicionados. Todos los derechos reservados.
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a href="https://wa.me/50492159931" class="whatsapp-float" target="_blank">💬</a>
+
+<script>
+  // Animación de aparición al hacer scroll
+  const sections = document.querySelectorAll("section");
+  const showOnScroll = () => {
+    const triggerBottom = window.innerHeight * 0.85;
+    sections.forEach(sec => {
+      const rect = sec.getBoundingClientRect().top;
+      if(rect < triggerBottom) {
+        sec.classList.add("visible");
+      }
+    });
+  };
+  window.addEventListener("scroll", showOnScroll);
+  showOnScroll();
+</script>
+
+</body>
+</html>
+
